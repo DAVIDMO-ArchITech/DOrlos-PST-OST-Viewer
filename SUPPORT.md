@@ -1,8 +1,8 @@
 # Getting help
 
-- **Questions and how-to:** [Discussions → Q&A](https://github.com/DAVIDMO-ArchITech/dorlo-pst-ost-viewer/discussions/categories/q-a)
-- **Bugs:** [open a bug report](https://github.com/DAVIDMO-ArchITech/dorlo-pst-ost-viewer/issues/new?template=bug_report.yml)
-- **Feature ideas:** [Discussions → Ideas](https://github.com/DAVIDMO-ArchITech/dorlo-pst-ost-viewer/discussions/categories/ideas)
+- **Questions and how-to:** [Discussions → Q&A](https://github.com/DAVIDMO-ArchITech/DOrlos-PST-OST-Viewer/discussions/categories/q-a)
+- **Bugs:** [open a bug report](https://github.com/DAVIDMO-ArchITech/DOrlos-PST-OST-Viewer/issues/new?template=bug_report.yml)
+- **Feature ideas:** [Discussions → Ideas](https://github.com/DAVIDMO-ArchITech/DOrlos-PST-OST-Viewer/discussions/categories/ideas)
 
 Check the [FAQ in the README](README.md#faq) first. Most "can't open the file" problems are solved there.
 

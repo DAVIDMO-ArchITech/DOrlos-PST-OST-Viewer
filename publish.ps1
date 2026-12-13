@@ -5,7 +5,7 @@ Set-Location $PSScriptRoot
 
 [xml]$proj = Get-Content .\SimplePstViewer.csproj
 $version = ($proj.Project.PropertyGroup | Where-Object { $_.Version } | Select-Object -First 1).Version
-$name = "DOrlo-PST-OST-Viewer-v$version-win-x64"
+$name = "DOrlos-PST-OST-Viewer-v$version-win-x64"
 
 Remove-Item .\publish, .\dist -Recurse -Force -ErrorAction SilentlyContinue
 

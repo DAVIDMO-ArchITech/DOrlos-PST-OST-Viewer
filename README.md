@@ -8,10 +8,10 @@
 
 No Outlook needed. No sign-up, no watermarks, no limits. One small download that just runs.
 
-[![Download](https://img.shields.io/badge/Download-Windows%20x64-F08A24?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/DAVIDMO-ArchITech/dorlo-pst-ost-viewer/releases/latest)
+[![Download](https://img.shields.io/badge/Download-Windows%20x64-F08A24?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/DAVIDMO-ArchITech/DOrlos-PST-OST-Viewer/releases/latest)
 
-[![Latest release](https://img.shields.io/github/v/release/DAVIDMO-ArchITech/dorlo-pst-ost-viewer?color=1A6FD1)](https://github.com/DAVIDMO-ArchITech/dorlo-pst-ost-viewer/releases/latest)
-[![Downloads](https://img.shields.io/github/downloads/DAVIDMO-ArchITech/dorlo-pst-ost-viewer/total?color=19A979)](https://github.com/DAVIDMO-ArchITech/dorlo-pst-ost-viewer/releases)
+[![Latest release](https://img.shields.io/github/v/release/DAVIDMO-ArchITech/DOrlos-PST-OST-Viewer?color=1A6FD1)](https://github.com/DAVIDMO-ArchITech/DOrlos-PST-OST-Viewer/releases/latest)
+[![Downloads](https://img.shields.io/github/downloads/DAVIDMO-ArchITech/DOrlos-PST-OST-Viewer/total?color=19A979)](https://github.com/DAVIDMO-ArchITech/DOrlos-PST-OST-Viewer/releases)
 [![License: MIT](https://img.shields.io/badge/License-MIT-6A717B)](LICENSE)
 ![Windows 10 | 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D4)
 
@@ -40,7 +40,7 @@ This app does the everyday part (**open the file, find the email, read it, save 
 | 📎 **Attachments** | Click any attachment to save it, or save **all** of a message's attachments to a folder in one click. Pictures embedded in an email show in the message. |
 | 🖨️ **Print** | Prints with a proper email header (From, Sent, To, Cc, Subject, Attachments), the way Outlook does. |
 | 📄 **Export to PDF** | Saves a clean PDF of any message with the header included. No watermark, no page limit. |
-| 🖱️ **Drag and drop** | Drop a `.pst` or `.ost` file onto the window, or open it from the command line: `DOrlo-PST-OST-Viewer.exe "C:\Mail\archive.pst"`. |
+| 🖱️ **Drag and drop** | Drop a `.pst` or `.ost` file onto the window, or open it from the command line: `DOrlos-PST-OST-Viewer.exe "C:\Mail\archive.pst"`. |
 | ⚡ **Fast with big files** | Only what you look at is read, the list is virtualized, and previews load in the background, so multi-GB archives stay responsive. |
 | 📦 **Portable** | One `.exe`. No installer, no admin rights, nothing written to the registry. Run it from a USB stick if you like. |
 
@@ -77,7 +77,7 @@ This app does the everyday part (**open the file, find the email, read it, save 
 
 ## Download and run
 
-1. Go to **[Releases](https://github.com/DAVIDMO-ArchITech/dorlo-pst-ost-viewer/releases/latest)** and download **`DOrlo-PST-OST-Viewer-…-win-x64.exe`**. A `.zip` of the same file is also there.
+1. Go to **[Releases](https://github.com/DAVIDMO-ArchITech/DOrlos-PST-OST-Viewer/releases/latest)** and download **`DOrlos-PST-OST-Viewer-…-win-x64.exe`**. A `.zip` of the same file is also there.
 2. Double-click it. There's nothing to install.
 3. Click **Open File** (or press `Ctrl+O`) and pick your `.pst` or `.ost`.
 
@@ -102,10 +102,10 @@ This is a one-person project, kept simple on purpose:
 
 | I want to… | Go here |
 |---|---|
-| Ask a question or get help | 💬 [Discussions → Q&A](https://github.com/DAVIDMO-ArchITech/dorlo-pst-ost-viewer/discussions/categories/q-a) |
-| Report a bug | 🐞 [Open a bug report](https://github.com/DAVIDMO-ArchITech/dorlo-pst-ost-viewer/issues/new?template=bug_report.yml) |
-| Suggest a feature | 💡 [Discussions → Ideas](https://github.com/DAVIDMO-ArchITech/dorlo-pst-ost-viewer/discussions/categories/ideas) |
-| Say thanks or show how you use it | 🙌 [Discussions → Show and tell](https://github.com/DAVIDMO-ArchITech/dorlo-pst-ost-viewer/discussions/categories/show-and-tell) |
+| Ask a question or get help | 💬 [Discussions → Q&A](https://github.com/DAVIDMO-ArchITech/DOrlos-PST-OST-Viewer/discussions/categories/q-a) |
+| Report a bug | 🐞 [Open a bug report](https://github.com/DAVIDMO-ArchITech/DOrlos-PST-OST-Viewer/issues/new?template=bug_report.yml) |
+| Suggest a feature | 💡 [Discussions → Ideas](https://github.com/DAVIDMO-ArchITech/DOrlos-PST-OST-Viewer/discussions/categories/ideas) |
+| Say thanks or show how you use it | 🙌 [Discussions → Show and tell](https://github.com/DAVIDMO-ArchITech/DOrlos-PST-OST-Viewer/discussions/categories/show-and-tell) |
 
 **Please never upload your PST/OST file or real emails.** They contain private mail. A screenshot (with names blurred) and the file size are usually enough.
 
@@ -148,7 +148,7 @@ No. There's no telemetry, no update checks and no accounts. The only network req
 
 ## Roadmap
 
-Ideas being considered (vote or suggest in [Ideas](https://github.com/DAVIDMO-ArchITech/dorlo-pst-ost-viewer/discussions/categories/ideas)):
+Ideas being considered (vote or suggest in [Ideas](https://github.com/DAVIDMO-ArchITech/DOrlos-PST-OST-Viewer/discussions/categories/ideas)):
 
 - [ ] Search across all folders at once
 - [ ] Export messages as `.eml` / `.msg`
@@ -162,8 +162,8 @@ Ideas being considered (vote or suggest in [Ideas](https://github.com/DAVIDMO-Ar
 You need the [.NET 11 SDK](https://dotnet.microsoft.com/download) (or Visual Studio 2026 with the .NET desktop workload).
 
 ```powershell
-git clone https://github.com/DAVIDMO-ArchITech/dorlo-pst-ost-viewer.git
-cd dorlo-pst-ost-viewer
+git clone https://github.com/DAVIDMO-ArchITech/DOrlos-PST-OST-Viewer.git
+cd DOrlos-PST-OST-Viewer
 dotnet run                 # run in debug
 .\publish.ps1              # build the single-file release into .\dist
 ```
